@@ -1,0 +1,15 @@
+attack,n_rows,seeds,top1_feature,top1_in_seeds,top3_in_8plus_seeds,top5_jaccard
+Bot,200,10,Destination Port,10,Destination Port,1.0
+DDoS,200,10,min_seg_size_forward,10,Fwd Packet Length Max; Total Length of Fwd Packets; min_seg_size_forward,0.84
+DoS GoldenEye,200,10,Bwd IAT Std,10,Bwd IAT Std; Flow IAT Min; Total Length of Bwd Packets,0.83
+DoS Hulk,200,10,Fwd IAT Std,10,FIN Flag Count; Fwd IAT Std; Init_Win_bytes_forward,0.71
+DoS Slowhttptest,200,10,Flow IAT Mean,10,Flow IAT Mean; Fwd IAT Min; Fwd Packet Length Mean,0.93
+DoS slowloris,200,10,Bwd Packet Length Mean,10,Bwd IAT Min; Bwd Packet Length Mean,0.87
+FTP-Patator,200,10,Destination Port,10,Destination Port; Total Length of Fwd Packets,0.7
+Heartbleed,2,10,Bwd Packet Length Max,10,Bwd Packet Length Max,0.48
+Infiltration,7,10,Destination Port,10,Destination Port; act_data_pkt_fwd,0.76
+PortScan,200,10,Flow Duration,10,Flow Duration; PSH Flag Count,0.75
+SSH-Patator,200,10,Destination Port,10,Bwd Header Length; Destination Port,0.75
+Web Attack_Brute Force,200,10,Init_Win_bytes_backward,10,Fwd IAT Min; Fwd Packet Length Std; Init_Win_bytes_backward,0.81
+Web Attack_Sql Injection,4,10,Init_Win_bytes_backward,6,Flow Duration; Init_Win_bytes_backward,0.71
+Web Attack_XSS,130,10,Init_Win_bytes_backward,10,Fwd IAT Min; Init_Win_bytes_backward,0.7
