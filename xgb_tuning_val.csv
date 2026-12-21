@@ -1,0 +1,10 @@
+config,n_estimators,max_depth,learning_rate,subsample,colsample_bytree,val_macro_f1,val_accuracy,seconds
+"[('colsample_bytree', 1.0), ('learning_rate', 0.1), ('max_depth', 6), ('n_estimators', 100), ('subsample', 1.0)]",100,6,0.1,1.0,1.0,0.9079,0.9897,54
+"[('colsample_bytree', 1.0), ('learning_rate', 0.2), ('max_depth', 8), ('n_estimators', 150), ('subsample', 0.8)]",150,8,0.2,0.8,1.0,0.926,0.9887,39
+"[('colsample_bytree', 1.0), ('learning_rate', 0.05), ('max_depth', 4), ('n_estimators', 100), ('subsample', 1.0)]",100,4,0.05,1.0,1.0,0.8944,0.9889,18
+"[('colsample_bytree', 1.0), ('learning_rate', 0.1), ('max_depth', 4), ('n_estimators', 200), ('subsample', 1.0)]",200,4,0.1,1.0,1.0,0.9428,0.9899,41
+"[('colsample_bytree', 0.8), ('learning_rate', 0.05), ('max_depth', 4), ('n_estimators', 100), ('subsample', 1.0)]",100,4,0.05,1.0,0.8,0.8779,0.9888,18
+"[('colsample_bytree', 0.8), ('learning_rate', 0.2), ('max_depth', 4), ('n_estimators', 200), ('subsample', 0.8)]",200,4,0.2,0.8,0.8,0.9446,0.9893,39
+"[('colsample_bytree', 0.6), ('learning_rate', 0.1), ('max_depth', 6), ('n_estimators', 200), ('subsample', 1.0)]",200,6,0.1,1.0,0.6,0.9464,0.9901,38
+"[('colsample_bytree', 0.8), ('learning_rate', 0.2), ('max_depth', 6), ('n_estimators', 200), ('subsample', 1.0)]",200,6,0.2,1.0,0.8,0.9473,0.9899,40
+"[('colsample_bytree', 0.6), ('learning_rate', 0.2), ('max_depth', 8), ('n_estimators', 150), ('subsample', 1.0)]",150,8,0.2,1.0,0.6,0.9475,0.9897,33

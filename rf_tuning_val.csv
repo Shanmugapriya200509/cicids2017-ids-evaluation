@@ -1,0 +1,10 @@
+config,n_estimators,max_depth,min_samples_leaf,max_features,val_macro_f1,val_accuracy,seconds
+"[('max_depth', None), ('max_features', 'sqrt'), ('min_samples_leaf', 1), ('n_estimators', 100)]",100,,1,sqrt,0.8992,0.9864,15
+"[('max_depth', 40), ('max_features', 0.3), ('min_samples_leaf', 4), ('n_estimators', 200)]",200,40.0,4,0.3,0.9021,0.9883,62
+"[('max_depth', 20), ('max_features', 'sqrt'), ('min_samples_leaf', 1), ('n_estimators', 200)]",200,20.0,1,sqrt,0.8907,0.9871,18
+"[('max_depth', 40), ('max_features', 'sqrt'), ('min_samples_leaf', 2), ('n_estimators', 100)]",100,40.0,2,sqrt,0.8908,0.9865,9
+"[('max_depth', 40), ('max_features', 0.3), ('min_samples_leaf', 1), ('n_estimators', 100)]",100,40.0,1,0.3,0.9019,0.9878,26
+"[('max_depth', 20), ('max_features', 'sqrt'), ('min_samples_leaf', 4), ('n_estimators', 100)]",100,20.0,4,sqrt,0.8755,0.986,10
+"[('max_depth', 40), ('max_features', 0.3), ('min_samples_leaf', 1), ('n_estimators', 200)]",200,40.0,1,0.3,0.9018,0.9879,48
+"[('max_depth', 20), ('max_features', 0.3), ('min_samples_leaf', 2), ('n_estimators', 200)]",200,20.0,2,0.3,0.8954,0.9886,48
+"[('max_depth', 20), ('max_features', 'sqrt'), ('min_samples_leaf', 1), ('n_estimators', 100)]",100,20.0,1,sqrt,0.8972,0.988,9
