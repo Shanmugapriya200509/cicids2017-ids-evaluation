@@ -32,6 +32,7 @@ The result files below are also in the folder `results_final/`.
 | Table XIII: per-class results over ten splits | `perclass_10seeds_RF_XGB.csv`, `perclass_summary_mean_sd.csv` |
 | SHAP stability across seeds | `shap_stability_per_seed.csv`, `shap_stability_summary.csv` |
 | SHAP on the reduced feature set (61 features) | `shap_reduced_per_seed.csv` (per seed), `shap_reduced_vs_full.csv` (comparison with the 78-feature run) |
+| Hyperparameter sensitivity check (seed 42) | `xgb_tuning_val.csv` and `rf_tuning_val.csv` (validation search), `tuning_test_seed42.csv` (default vs tuned, tested once on the seed-42 test split) |
 | Reduced-feature runs (redundant columns removed) | `results_reduced.csv` |
 | Code | `FinalAdvanced_Intrusion_Detection_CICIDS2017_final.ipynb` |
 
