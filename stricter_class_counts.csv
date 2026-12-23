@@ -1,0 +1,151 @@
+seed,label,n_original,n_remaining,evaluable
+42,BENIGN,2000,1634,True
+42,Bot,390,67,True
+42,DDoS,2000,431,True
+42,DoS GoldenEye,2000,1229,True
+42,DoS Hulk,2000,1659,True
+42,DoS Slowhttptest,1046,33,True
+42,DoS slowloris,1077,43,True
+42,FTP-Patator,1186,23,True
+42,Heartbleed,2,2,False
+42,Infiltration,7,6,True
+42,PortScan,2000,742,True
+42,SSH-Patator,644,69,True
+42,Web Attack_Brute Force,294,6,True
+42,Web Attack_Sql Injection,4,2,False
+42,Web Attack_XSS,130,3,False
+43,BENIGN,2000,1631,True
+43,Bot,390,65,True
+43,DDoS,2000,402,True
+43,DoS GoldenEye,2000,1171,True
+43,DoS Hulk,2000,1655,True
+43,DoS Slowhttptest,1046,32,True
+43,DoS slowloris,1077,46,True
+43,FTP-Patator,1186,22,True
+43,Heartbleed,2,2,False
+43,Infiltration,7,7,True
+43,PortScan,2000,747,True
+43,SSH-Patator,644,79,True
+43,Web Attack_Brute Force,294,11,True
+43,Web Attack_Sql Injection,4,2,False
+43,Web Attack_XSS,130,5,True
+44,BENIGN,2000,1655,True
+44,Bot,390,77,True
+44,DDoS,2000,397,True
+44,DoS GoldenEye,2000,1220,True
+44,DoS Hulk,2000,1675,True
+44,DoS Slowhttptest,1046,34,True
+44,DoS slowloris,1077,42,True
+44,FTP-Patator,1186,21,True
+44,Heartbleed,2,2,False
+44,Infiltration,7,7,True
+44,PortScan,2000,735,True
+44,SSH-Patator,644,67,True
+44,Web Attack_Brute Force,294,8,True
+44,Web Attack_Sql Injection,4,3,False
+44,Web Attack_XSS,130,7,True
+45,BENIGN,2000,1624,True
+45,Bot,390,71,True
+45,DDoS,2000,404,True
+45,DoS GoldenEye,2000,1206,True
+45,DoS Hulk,2000,1691,True
+45,DoS Slowhttptest,1046,39,True
+45,DoS slowloris,1077,39,True
+45,FTP-Patator,1186,26,True
+45,Heartbleed,2,2,False
+45,Infiltration,7,7,True
+45,PortScan,2000,736,True
+45,SSH-Patator,644,73,True
+45,Web Attack_Brute Force,294,9,True
+45,Web Attack_Sql Injection,4,1,False
+45,Web Attack_XSS,130,5,True
+46,BENIGN,2000,1658,True
+46,Bot,390,71,True
+46,DDoS,2000,418,True
+46,DoS GoldenEye,2000,1221,True
+46,DoS Hulk,2000,1665,True
+46,DoS Slowhttptest,1046,35,True
+46,DoS slowloris,1077,58,True
+46,FTP-Patator,1186,26,True
+46,Heartbleed,2,2,False
+46,Infiltration,7,7,True
+46,PortScan,2000,744,True
+46,SSH-Patator,644,76,True
+46,Web Attack_Brute Force,294,8,True
+46,Web Attack_Sql Injection,4,3,False
+46,Web Attack_XSS,130,3,False
+47,BENIGN,2000,1635,True
+47,Bot,390,60,True
+47,DDoS,2000,421,True
+47,DoS GoldenEye,2000,1227,True
+47,DoS Hulk,2000,1680,True
+47,DoS Slowhttptest,1046,40,True
+47,DoS slowloris,1077,56,True
+47,FTP-Patator,1186,23,True
+47,Heartbleed,2,2,False
+47,Infiltration,7,7,True
+47,PortScan,2000,756,True
+47,SSH-Patator,644,60,True
+47,Web Attack_Brute Force,294,8,True
+47,Web Attack_Sql Injection,4,2,False
+47,Web Attack_XSS,130,5,True
+48,BENIGN,2000,1627,True
+48,Bot,390,61,True
+48,DDoS,2000,425,True
+48,DoS GoldenEye,2000,1182,True
+48,DoS Hulk,2000,1674,True
+48,DoS Slowhttptest,1046,33,True
+48,DoS slowloris,1077,48,True
+48,FTP-Patator,1186,27,True
+48,Heartbleed,2,2,False
+48,Infiltration,7,7,True
+48,PortScan,2000,714,True
+48,SSH-Patator,644,54,True
+48,Web Attack_Brute Force,294,9,True
+48,Web Attack_Sql Injection,4,4,False
+48,Web Attack_XSS,130,8,True
+49,BENIGN,2000,1626,True
+49,Bot,390,66,True
+49,DDoS,2000,404,True
+49,DoS GoldenEye,2000,1212,True
+49,DoS Hulk,2000,1656,True
+49,DoS Slowhttptest,1046,31,True
+49,DoS slowloris,1077,47,True
+49,FTP-Patator,1186,22,True
+49,Heartbleed,2,2,False
+49,Infiltration,7,7,True
+49,PortScan,2000,748,True
+49,SSH-Patator,644,100,True
+49,Web Attack_Brute Force,294,9,True
+49,Web Attack_Sql Injection,4,0,False
+49,Web Attack_XSS,130,7,True
+50,BENIGN,2000,1671,True
+50,Bot,390,61,True
+50,DDoS,2000,431,True
+50,DoS GoldenEye,2000,1259,True
+50,DoS Hulk,2000,1669,True
+50,DoS Slowhttptest,1046,38,True
+50,DoS slowloris,1077,56,True
+50,FTP-Patator,1186,23,True
+50,Heartbleed,2,2,False
+50,Infiltration,7,6,True
+50,PortScan,2000,736,True
+50,SSH-Patator,644,69,True
+50,Web Attack_Brute Force,294,8,True
+50,Web Attack_Sql Injection,4,2,False
+50,Web Attack_XSS,130,5,True
+51,BENIGN,2000,1689,True
+51,Bot,390,65,True
+51,DDoS,2000,403,True
+51,DoS GoldenEye,2000,1222,True
+51,DoS Hulk,2000,1653,True
+51,DoS Slowhttptest,1046,30,True
+51,DoS slowloris,1077,47,True
+51,FTP-Patator,1186,21,True
+51,Heartbleed,2,2,False
+51,Infiltration,7,7,True
+51,PortScan,2000,762,True
+51,SSH-Patator,644,67,True
+51,Web Attack_Brute Force,294,6,True
+51,Web Attack_Sql Injection,4,2,False
+51,Web Attack_XSS,130,4,False

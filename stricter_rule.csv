@@ -1,0 +1,8 @@
+parameter,value
+distance_threshold,0.01
+distance,Euclidean on standardised features
+distance_features,61 (constant and duplicate columns dropped)
+scaler,StandardScaler fitted on the training rows of each seed
+min_rows_for_evaluable_class,5
+fixed_from,seed 42 test-to-train distances only
+locked_before_any_model_metric,yes
