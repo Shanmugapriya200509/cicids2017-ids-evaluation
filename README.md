@@ -14,7 +14,7 @@ CICIDS2017
 `FinalAdvanced_Intrusion_Detection_CICIDS2017.ipynb`
 
 ## Environment
-Python and machine learning library versions will be documented after verification against the environment used for the reported experiments.
+Library versions are listed in `requirements.txt`.
 
 ## Files used for the tables in the paper
 
@@ -34,8 +34,9 @@ The result files below are also in the folder `results_final/`.
 | SHAP on the reduced feature set (61 features) | `shap_reduced_per_seed.csv` (per seed), `shap_reduced_vs_full.csv` (comparison with the 78-feature run) |
 | Hyperparameter sensitivity check (seed 42) | `xgb_tuning_val.csv` and `rf_tuning_val.csv` (validation search), `tuning_test_seed42.csv` (default vs tuned, tested once on the seed-42 test split) |
 | Reduced-feature runs (redundant columns removed) | `results_reduced.csv` |
+| Stricter test split (near-duplicate filter), Table XV | Rule and threshold fixed on seed 42: `stricter_rule.csv`, `stricter_nn_distance_seed42.csv`, `stricter_class_counts_seed42.csv`. Per seed (42-51): `stricter_split_per_seed.csv` (RF and XGBoost, original vs stricter), `stricter_class_counts.csv`, `stricter_shap_overlap.csv` (SHAP top-5 and top-1 comparison), `stricter_shap_control.csv` (random-subset control). Summaries: `stricter_summary_mean_sd.csv`, `stricter_class_summary.csv`, `stricter_shap_summary.csv` |
 | Code | `FinalAdvanced_Intrusion_Detection_CICIDS2017_final.ipynb` |
 
 Files uploaded earlier (`ablation_results.csv`, `results_withdup.csv`, `class_count.csv`, `classwise_seed42_*.csv`, `shap_per_attack.csv`, `shape_summary.csv`, the older notebook) come from an earlier version of the analysis and have not been re-checked against the final paper. `ablation_results.csv` is superseded by `ablation_results_table_IX.csv`.
 
-Input file: `combinenew.csv`, 872,409,302 bytes, MD5 `7dc8be623c2827a6110adf7c5ec86936`. The source page of this file was not recorded. Verify the MD5 after any transfer.
+Input file: `combinenew.csv`, 872,409,302 bytes, MD5 `7dc8be623c2827a6110adf7c5ec86936`. Source: Kaggle, https://www.kaggle.com/datasets/naeem41/cicids2017-dataset (a re-download gave the same size and MD5). Verify the MD5 after any transfer.
